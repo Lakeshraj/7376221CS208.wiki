@@ -11,6 +11,7 @@ Welcome to the 7376221CS208 wiki!
 ![image](https://github.com/Lakeshraj/7376221CS208/assets/148881690/125dd006-8218-4560-a0df-e7fd4142e1ce)
 ![connected to database](https://github.com/Lakeshraj/7376221CS208/assets/148881690/0aa41fc7-b7c8-4641-ac11-6bc9f57b96f6)
 ![POSTMAN](https://github.com/Lakeshraj/7376221CS208/assets/148881690/cb81c338-a978-437d-8eed-3182eaf1d2ea)
+![image](https://github.com/Lakeshraj/7376221CS208/assets/148881690/f5924afb-403a-44ed-9fab-57d0ef1f356f)
 
 
 
